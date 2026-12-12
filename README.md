@@ -1,7 +1,4 @@
-[ebb-memory-使用说明.md](https://github.com/user-attachments/files/36252840/ebb-memory-.md)
-# Operit-ebb-memory
-遗忘曲线记忆（Operit 版），基于 dsh-ebbinghaus 改编。
-# 遗忘曲线记忆（Operit 版）
+# 遗忘曲线记忆（Operit 版）v1.0.2
 
 把 dsh-ebbinghaus 那套模型搬到了 Operit 上，并加了「按对话 / 按角色卡分库」。
 
@@ -9,7 +6,7 @@
 
 两种方式，任选：
 
-1. Operit 里「包管理 → 导入」选 `/sdcard/Download/ebb-memory-v1.0.0.toolpkg`
+1. Operit 里「包管理 → 导入」选 `/sdcard/Download/ebb-memory-v1.0.2.toolpkg`
 2. 已经复制到 `Android/data/com.ai.assistance.operit/files/packages/` 了，重启 Operit 让它扫一遍
 
 装完在包列表里叫「遗忘曲线记忆」，子包「遗忘曲线记忆工具」默认开启。
@@ -76,7 +73,7 @@ ebb_scope action=set sweepHours=6        # 0 = 关掉自动扫描
 /sdcard/Download/Operit/data/ebb_memory/store.json
 ```
 
-一个 JSON 文件，可以直接备份/搬运/手改。
+一个 JSON 文件，可以直接备份/搬运/手改。文件里有一个 `_credits` 字段，记录来源与适配者，请不要删除。
 
 ## 跟原版的区别
 
@@ -103,4 +100,6 @@ Operit 版适配：JJ-CuNO32
 协助适配：Amuse
 ```
 
-仅作个人非商业使用。二次分发请一并保留 LICENSE 与 CREDITS.md。
+仅作个人非商业使用。
+
+**二次分发必须完整保留**：本文件、`LICENSE`、`CREDITS.md`、`packages/ebb_memory.js` 顶部的版权注释块、`manifest.json` 的 `author` 字段、以及 `store.json` 里的 `_credits` 字段。依据 MIT 协议，以上任何一项被删除或篡改，该分发即属未获授权的使用。
